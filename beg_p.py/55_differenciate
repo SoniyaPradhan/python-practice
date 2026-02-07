@@ -1,0 +1,24 @@
+# l = [2, 3, 4, 5, 6]
+
+# print (type(l)==list)
+
+# print (isinstance(l,list))
+
+
+
+class smartphone:
+    def name(self):
+        pass
+
+class nokia(smartphone):
+    def phone_name(self):
+        pass
+
+obj_sp = smartphone()
+obj_n = nokia()
+
+print(type (obj_sp)==smartphone)
+print(type(obj_n)==smartphone) # type ma different rakhyo bhaney false aaunxa
+print()
+print(isinstance(obj_sp, smartphone))
+print(isinstance(obj_n, smartphone))  # isinstance ma type different rakhda in true nai aaunxa

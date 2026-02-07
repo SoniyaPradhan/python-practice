@@ -1,0 +1,19 @@
+def maxprofit(prices):
+    min_price = float('inf')
+    max_profit = 0
+
+    for price in prices:
+        if price < min_price:
+            min_price = price
+        else:
+            profit = price - min_price
+            if profit > max_profit:
+                max_profit = profit
+    
+    return max_profit
+
+prices1 = [10, 1, 5, 6, 7, 1]
+print(maxprofit(prices1))
+
+prices2 = [10, 8, 7, 5, 2]
+print(maxprofit(prices2))

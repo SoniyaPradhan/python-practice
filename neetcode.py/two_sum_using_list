@@ -1,0 +1,14 @@
+nums1 = [1, 2, 3, 3]           
+nums2 = [1, 2, 3, 4]           
+
+def containsDuplicate(nums):
+    seen = list()                
+    for n in nums:             
+        if n in seen:           
+            return True         
+        seen.append(n)             
+    return False               
+                                
+            
+print(containsDuplicate(nums1))
+print(containsDuplicate(nums2))
